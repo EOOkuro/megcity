@@ -123,8 +123,43 @@ export const PHOTOS = {
   team: { src: "team", pos: "50% 25%", alt: "A club team in blue striped kits lined up on a turf field", caption: "Club soccer in Chicago" },
 };
 
-// Set the address of the FedOs app when it is live. Leave empty to hide the button.
-export const FEDOS = { url: "" };
+// FedOS: the platform behind the leagues. Copy follows thefedos.com.
+export const FEDOS = {
+  url: "https://www.thefedos.com",
+  signup: "https://www.thefedos.com/signup",
+  login: "https://www.thefedos.com/login",
+  demo: "mailto:eookuro@tekkerz.co?subject=FedOS%20demo",
+  headline: "Run your whole season from one place.",
+  intro: "FedOS is the operating system for leagues, clubs and schools: registration, rosters, schedules, results and fees, built for the people who actually run youth and community sports.",
+  running: ["Chicago Futsal League", "SMESL", "Hyde Park Rangers"],
+  features: [
+    { name: "Registration that lands in the right place", text: "Every league and club gets its own sign-up form and its own link. Put it on your website, or share the link. Each sign-up goes straight into that league's or club's list." },
+    { name: "Rosters and divisions", text: "Set up divisions by age and gender, approve team entries, and manage rosters and join requests without a spreadsheet." },
+    { name: "Schedules people actually check", text: "Build the season, post practices and games, collect RSVPs, and share a link so families see the same schedule you do." },
+    { name: "Fees and payments", text: "Set the registration fee for your league or club and let parents pay online. Say whether the player or the club covers it." },
+    { name: "Results and standings", text: "Teams submit scores, the other side confirms, and standings update. Disputes get flagged for you." },
+    { name: "Messages", text: "Players and parents can write to a team directly. Only the family and the club's admins can see the conversation." },
+  ],
+  audiences: [
+    { name: "Leagues", text: "Run divisions, teams, schedules, results and fees for every club that plays with you." },
+    { name: "Clubs, schools and groups", text: "Keep your players, teams and calendar in one place, and join the leagues you play in." },
+    { name: "Players and parents", text: "Register once, find a team, see the schedule, pay the fee, and update your details when something changes." },
+  ],
+  steps: [
+    { name: "Create your league, club or group", text: "Free to start. One login can run as many as you need." },
+    { name: "Share your registration link", text: "Families fill in one form for every child, and you see them as they arrive." },
+    { name: "Build rosters and the schedule", text: "Place players on teams, add games and practices, and invite everyone to the calendar." },
+    { name: "Collect fees and run the season", text: "Parents pay online, teams report scores, and standings keep themselves up to date." },
+  ],
+  pricing: "Starting a league, club or group is free. For larger organizations and multi-league setups, tell us what you run and we'll put together a plan.",
+  faq: [
+    { q: "Who is FedOS for?", a: "Leagues, clubs, schools and community groups that run youth and community sports, plus the players and parents who sign up with them." },
+    { q: "Can one person run more than one league or club?", a: "Yes. One login can run as many leagues, clubs or groups as you need." },
+    { q: "Do I have to change my website?", a: "No. Every league and club gets its own registration link. Put it on your current website, or just share the link." },
+    { q: "What can a family change after registering?", a: "Families can update their details when something changes, so you do not have to chase corrections." },
+    { q: "How much does it cost?", a: "Starting a league, club or group is free. For larger organizations and multi-league setups, get in touch and we'll put together a plan." },
+  ],
+};
 
 // Older MegCity league pages from the WordPress site, still available.
 export const LEGACY = [

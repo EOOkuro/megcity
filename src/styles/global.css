@@ -89,3 +89,22 @@ ul.chips { display:flex; flex-wrap:wrap; gap:10px; } ul.chips .chip,ul.chips .ta
 .photo.narrow { max-width:560px; margin:32px 0; } .photo.narrow img { height:auto; }
 .monogram { display:flex; align-items:center; justify-content:center; width:110px; height:110px; border-radius:50%; background:var(--indigo); color:#fff; font-weight:900; font-size:36px; letter-spacing:-.02em; }
 .photo-grid.four { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+
+/* ── FedOS page ── */
+.fedos-hero { background:var(--purple); color:#fff; padding:clamp(48px,8vw,110px) clamp(18px,5vw,64px); }
+.fedos-hero h1 { color:#fff; font-size:clamp(40px,7vw,96px); margin:0 0 24px; max-width:900px; }
+.fedos-hero .eyebrow { font-weight:800; letter-spacing:.2em; font-size:13px; text-transform:uppercase; margin:0 0 18px; color:#fff; opacity:.8; }
+.fedos-hero .hero-copy { color:#fff; max-width:640px; }
+.fedos-hero .hero-button { background:#fff; color:var(--indigo); } .fedos-hero .hero-button:hover { background:var(--indigo); color:#fff; }
+.fedos-hero .text-link { color:#fff; border-color:#fff; } .fedos-hero .fine { margin:26px 0 0; font-size:15px; } .fedos-hero .fine a { color:#fff; text-decoration:underline; font-weight:700; }
+.band.tight-top { padding-bottom:0; } .band.tight-top h2 { font-size:clamp(22px,3vw,32px); }
+.feature-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1px; background:rgba(255,255,255,.25); margin:28px 0 0; border:1px solid rgba(255,255,255,.25); }
+.feature-grid.four { grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+.feature-grid li { background:var(--indigo); padding:28px; } .feature-grid h3 { color:#fff; font-size:21px; margin:6px 0 10px; letter-spacing:-.02em; } .feature-grid p { margin:0; font-size:15px; color:#e6e1f5; }
+.band.alt .step-num { background:#fff; color:var(--indigo); }
+.photo.wide { margin-top:28px; } .photo.wide img { aspect-ratio:21/9; height:auto; }
+.fedos-two { display:grid; grid-template-columns:1fr 1.2fr; gap:clamp(24px,5vw,72px); } .fedos-two h2 { font-size:clamp(26px,3.4vw,40px); }
+.faq { border-top:2px solid var(--ink); padding:14px 0; } .faq:last-child { border-bottom:2px solid var(--ink); }
+.faq summary { cursor:pointer; font-weight:800; color:var(--ink); } .faq p { margin:10px 0 0; max-width:560px; }
+.cta-band { background:var(--cream); border-top:2px solid var(--ink); } .cta-band .hero-actions .text-link { color:var(--ink); }
+@media (max-width:800px) { .fedos-two { grid-template-columns:1fr; } }
