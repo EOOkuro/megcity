@@ -5,14 +5,27 @@
 export const MISSION =
   "We use soccer to build access, belonging, leadership and long-term opportunity, and we keep the game accessible and equitable for all, from first kick to last.";
 
-export const ABOUT =
-  "MegCity Foundation develops neighborhood and community-owned clubs, local soccer pyramids, and pro/rel league structures, creating pathways for players of all backgrounds. Through partnerships with schools, parks and community organizations, we build access, belonging, leadership and long-term opportunity across Chicago communities.";
+// The unified model: soccer as a change agent, powered by infrastructure and put to work through programs.
+export const MODEL = {
+  statement:
+    "MegCity uses soccer as a change agent. We build the infrastructure that powers the change, and we run programs that put it to work.",
+  infrastructure: [
+    { name: "Leagues", text: "Local pyramids and pro/rel structures where every team has somewhere to move up to, and somewhere to start.", to: "/leagues", link: "See our leagues" },
+    { name: "Clubs and teams", text: "Neighborhood clubs that belong to the people who play in them.", to: "/incubation", link: "See the clubs" },
+    { name: "FedOS", text: "The system behind it: registration, schedules, results, fees and transfers for every league and club.", to: "/fedos", link: "See FedOS" },
+  ],
+  programs: [
+    { name: "Partnerships", text: "Schools, parks and community groups bring soccer to where people already are.", to: "/partners", link: "See partnerships" },
+    { name: "Incubation", text: "We build clubs, leagues and projects up until they can stand on their own.", to: "/incubation", link: "See incubation" },
+  ],
+};
 
-export const PILLARS = [
-  { name: "Community-owned clubs", text: "Neighborhood clubs that belong to the people who play in them." },
-  { name: "Local pyramids and pro/rel", text: "League structures where every team has somewhere to move up to, and somewhere to start." },
-  { name: "Pathways for everyone", text: "Players of every background, from a child's first kick to an adult's last match." },
-  { name: "Partnerships and programs", text: "Schools, parks and community groups bring soccer to where people already are." },
+// Entry paths on the home page: who you are -> where to go.
+export const HOME_PATHS = [
+  { name: "Teams and players", text: "Looking for a league? Register a team and see schedules.", links: [{ label: "See leagues", to: "/leagues" }] },
+  { name: "Schools, clubs and organizations", text: "Run a program with us, or build a club, league or project that stands on its own.", links: [{ label: "Partners", to: "/partners" }, { label: "Incubation", to: "/incubation" }] },
+  { name: "Leagues and federations", text: "Run registration, schedules, results, fees and transfers in one place.", links: [{ label: "See FedOS", to: "/fedos" }] },
+  { name: "Brands and sponsors", text: "Put your brand in the game.", links: [{ label: "Sponsor with us", to: "/sponsors" }] },
 ];
 
 export const STORY = [
@@ -55,10 +68,27 @@ export const LEAGUES = [
 export const PARTNERS_INTRO =
   "We work with schools, community groups and local organizations to run ongoing or one-off specialized programs that create direct community impact.";
 
-export const FUNDING = [
-  { name: "Grant-funded", text: "Programs backed by grants from foundations, public sources and community funders." },
-  { name: "Self-funded", text: "Programs paid for by MegCity, the partner or program fees, with no outside grant needed." },
-  { name: "Infrastructure-building", text: "Funding aimed at what lasts: fields, equipment, coach training and the systems that run a league." },
+// Two ways a partnership can go. Some stay as programming; others grow into something independent.
+export const PARTNER_PATHS = [
+  { name: "Ongoing or one-off programs", text: "Some partnerships stay focused on programming: a recurring program at your school or park, or a one-off specialized event." },
+  { name: "Programs that grow", text: "Others can grow over time into an incubated club, league or project that stands on its own.", to: "/incubation", link: "See incubation" },
+];
+
+export const PARTNER_QUESTIONS = [
+  "Could you run a program at our school, park or organization?",
+  "We have an idea. Does it fit with MegCity?",
+  "Could our program grow into a club or league?",
+];
+
+export const LEAGUE_QUESTIONS = [
+  "Which league fits our team or club?",
+  "Can our club join a league this season?",
+];
+
+export const INCUBATION_QUESTIONS = [
+  "Can our club join incubation?",
+  "We run a league, program or project. Can it be incubated?",
+  "What would the first stage look like for us?",
 ];
 
 export const PARTNERS = [
@@ -101,13 +131,13 @@ export const CLUBS = [
   { name: "Club de Fútbol de Pilsen", area: "Pilsen", logo: "pilsen" },
   { name: "Pico FC", area: "Senegambian community", logo: "pico-fc" },
   { name: "Al Farooq", area: "Faith community", logo: "al-farooq" },
-  { name: "Hunnids AC", logo: "hunnids-ac" },
+  { name: "Hunnids AC", area: "Chicago", logo: "hunnids-ac" },
   { name: "Beverly FC", area: "Beverly", logo: "beverly-fc" },
   { name: "CF Colonia", area: "Back of the Yards · Latina women", logo: "cf-colonia" },
-  { name: "Nynam FC", area: "Homa Bay · Winam Gulf Region" },
-  { name: "Omoche FC", area: "Rangwe · Winam Gulf Region" },
-  { name: "Nyambare FC", area: "Rangwe · Winam Gulf Region" },
-  { name: "Chicago Wit", area: "Greater Grand Crossing · Black women" },
+  { name: "Nynam FC", mono: "NY", area: "Homa Bay · Winam Gulf Region" },
+  { name: "Omoche FC", mono: "OM", area: "Rangwe · Winam Gulf Region" },
+  { name: "Nyambare FC", mono: "NB", area: "Rangwe · Winam Gulf Region" },
+  { name: "Chicago Wit", mono: "CW", area: "Greater Grand Crossing · Black women" },
 ];
 
 // Our goals (About page).
@@ -115,7 +145,7 @@ export const GOALS = [
   { name: "Soccer as a change agent", text: "We use the game to open doors: access, belonging, leadership and long-term opportunity." },
   { name: "Growing soccer everywhere", text: "From Chicago to the Winam Gulf Region, we help soccer take root and grow in the places that want it." },
   { name: "Growing soccer in Black America", text: "Our roots. We are a South Side Chicago organization, and we build the game from here." },
-  { name: "Soccer for communities not well represented", text: "We bring the game to communities that are left out of it, and help them run it for themselves." },
+  { name: "Soccer for underrepresented communities", text: "We bring the game to communities left out of it, and help them run it for themselves." },
 ];
 
 // Photos. Files live in /public/photos.
@@ -159,18 +189,11 @@ export const FEDOS = {
     { name: "Clubs, schools and groups", text: "Keep your players, teams and calendar in one place, and join the leagues you play in." },
     { name: "Players and parents", text: "Register once, find a team, see the schedule, pay the fee, and update your details when something changes." },
   ],
-  steps: [
-    { name: "Create your league, club or group", text: "Free to start. One login can run as many as you need." },
-    { name: "Share your registration link", text: "Families fill in one form for every child, and you see them as they arrive." },
-    { name: "Build rosters and the schedule", text: "Place players on teams, add games and practices, and invite everyone to the calendar." },
-    { name: "Collect fees and run the season", text: "Parents pay online, teams report scores, and standings keep themselves up to date." },
-  ],
-  pricing: "Starting a league, club or group is free. For larger organizations and multi-league setups, tell us what you run and we'll put together a plan.",
   faq: [
-    { q: "Who is FedOS for?", a: "Federations, leagues, clubs, schools and community groups that run youth and community sports, plus the players and parents who sign up with them." },
+    { q: "Who is FedOS for?", a: "Federations, leagues, clubs, schools and community groups that run soccer, plus the players and parents who sign up with them." },
     { q: "Can one person run more than one league or club?", a: "Yes. One login can run as many leagues, clubs or groups as you need." },
     { q: "Do I have to change my website?", a: "No. Every league and club gets its own registration link. Put it on your current website, or just share the link." },
-    { q: "What can a family change after registering?", a: "Families can update their details when something changes, so you do not have to chase corrections." },
+    { q: "What can a family change after registering?", a: "Families can update their own details when something changes, so you do not have to chase corrections." },
     { q: "How much does it cost?", a: "Starting a league, club or group is free. For larger organizations and multi-league setups, get in touch and we'll put together a plan." },
   ],
 };
@@ -183,3 +206,23 @@ export const LEGACY = [
   { label: "Summer Soccer League", to: "/summer-soccer-league" },
   { label: "Membership", to: "/membership" },
 ];
+
+// Commercial brands: sponsorships and brand partnerships (separate from nonprofit/community Partners).
+export const SPONSORS = {
+  headline: "Put your brand in the game.",
+  intro: "Brands that back MegCity back a game that stays open to everyone. There are several ways in, from a single ad to a title sponsorship.",
+  ways: [
+    { name: "Advertising", text: "Reach players, families and fans across our leagues and channels." },
+    { name: "Title sponsorships", text: "Put your name on a league, division or tournament." },
+    { name: "Shirt and kit deals", text: "Your brand on team kits, from youth sides to adult clubs." },
+    { name: "Brand partnerships", text: "Build events, activations and campaigns with us." },
+    { name: "Live streams", text: "Sponsor live match coverage." },
+    { name: "Wing and channel partnerships", text: "Partner with a specific wing of MegCity, or with one of our channels." },
+  ],
+  questions: [
+    "Which sponsorship fits our brand?",
+    "Can we sponsor a league, division or tournament?",
+    "What would a shirt or kit deal look like?",
+    "We have a campaign idea. Can we build it with you?",
+  ],
+};

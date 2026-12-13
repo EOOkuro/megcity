@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { INCUBATION, CLUBS, PHOTOS } from "../data/content.js";
-import { SITE } from "../data/site.js";
+import { INCUBATION, INCUBATION_QUESTIONS, CLUBS, PHOTOS } from "../data/content.js";
 import Photo from "../components/Photo.jsx";
 import LogoCard from "../components/LogoCard.jsx";
+import Inquiry from "../components/Inquiry.jsx";
 
 export default function Incubation() {
   useEffect(() => { document.title = "Incubation – MegCity Foundation"; }, []);
@@ -29,7 +29,7 @@ export default function Incubation() {
 
       <h2>CLUBS IN INCUBATION</h2>
       <ul className="cards logos plain">
-        {CLUBS.map((c) => <li key={c.name}><LogoCard item={c} meta={c.area} action={c.url ? "See on FKF Leagues ↗" : null} /></li>)}
+        {CLUBS.map((c) => <li key={c.name}><LogoCard item={c} meta={c.area} /></li>)}
       </ul>
 
       <div className="photo-grid">
@@ -43,7 +43,7 @@ export default function Incubation() {
         <Link className="text-link" to="/partners">See our partners</Link>
       </aside>
 
-      <p><a className="btn" href={"mailto:" + SITE.email + "?subject=Incubating%20a%20club"}>Talk to us about incubation</a></p>
+      <Inquiry heading="ASK ABOUT INCUBATION" intro="Running a club, league, program or project? Ask us what incubation could look like for it." subject="Incubating with MegCity" questions={INCUBATION_QUESTIONS} light />
     </div>
   );
 }

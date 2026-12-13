@@ -1,8 +1,9 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { LOGOS } from "../data/images.js";
 import Photo from "../components/Photo.jsx";
-import { Link } from "react-router-dom";
-import { MISSION, ABOUT, PILLARS, LEAGUES, INCUBATION, CLUBS, PARTNERS, PARTNERS_INTRO, PHOTOS } from "../data/content.js";
+import ModelGrid from "../components/ModelGrid.jsx";
+import { MISSION, MODEL, HOME_PATHS, LEAGUES, INCUBATION, CLUBS, PARTNERS, PARTNERS_INTRO, PHOTOS } from "../data/content.js";
 
 export default function Home() {
   useEffect(() => { document.title = "MegCity Foundation | Soccer for all, from first kick to last"; }, []);
@@ -21,13 +22,24 @@ export default function Home() {
       </section>
 
       <section className="mission">
-        <h2>{ABOUT}</h2>
-        <div className="pillars">
-          {PILLARS.map((p) => <div key={p.name}><h3>{p.name}</h3><p>{p.text}</p></div>)}
-        </div>
+        <h2>{MODEL.statement}</h2>
+        <ModelGrid />
       </section>
 
       <section className="band">
+        <h2>Find your way in</h2>
+        <ul className="cards plain">
+          {HOME_PATHS.map((p) => (
+            <li className="card" key={p.name}>
+              <h3>{p.name}</h3>
+              <p>{p.text}</p>
+              <p className="path-links">{p.links.map((l) => <Link key={l.to} className="go" to={l.to}>{l.label} →</Link>)}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="band tight-top">
         <div className="band-head"><h2>Our leagues</h2><Link className="text-link" to="/leagues">All leagues</Link></div>
         <ul className="feature-row plain">
           {LEAGUES.map((l) => (

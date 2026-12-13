@@ -1,14 +1,17 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import Photo from "../components/Photo.jsx";
-import { LEAGUES, LEGACY, PHOTOS } from "../data/content.js";
+import Inquiry from "../components/Inquiry.jsx";
+import { LEAGUES, LEGACY, LEAGUE_QUESTIONS, PHOTOS } from "../data/content.js";
 
 export default function Leagues() {
   useEffect(() => { document.title = "Leagues – MegCity Foundation"; }, []);
   return (
     <div className="container prose">
       <h1 className="page-title">OUR LEAGUES</h1>
-      <p>Each league has its own site for schedules, teams and registration.</p>
+      <p>Each league has its own site for schedules, teams and registration. Teams and clubs: pick the league that fits and register or view schedules there.</p>
+
+      <h2>ACTIVE LEAGUES</h2>
       <ul className="cards plain">
         {LEAGUES.map((l) => (
           <li key={l.name}>
@@ -22,13 +25,17 @@ export default function Leagues() {
           </li>
         ))}
       </ul>
+
+      <Inquiry heading="NOT SURE WHERE YOUR TEAM FITS?" subject="Joining a MegCity league" questions={LEAGUE_QUESTIONS} light />
+
       <div className="photo-grid">
         <Photo photo={PHOTOS.park} />
         <Photo photo={PHOTOS.team} />
         <Photo photo={PHOTOS.coaches} />
       </div>
+
       <h2>MORE MEGCITY LEAGUE PAGES</h2>
-      <p>Earlier league pages and registrations from the MegCity site.</p>
+      <p>Earlier and seasonal pages from the MegCity site, kept for reference. For current sign-ups, use the active leagues above.</p>
       <ul className="chips plain">{LEGACY.map((l) => <li key={l.to}><Link className="tag" to={l.to}>{l.label}</Link></li>)}</ul>
     </div>
   );

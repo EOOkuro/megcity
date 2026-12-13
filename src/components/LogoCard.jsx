@@ -9,7 +9,7 @@ export default function LogoCard({ item, meta, action }) {
       <div className="logo-box">
         {item.logo && LOGOS[item.logo]
           ? <img src={LOGOS[item.logo]} alt="" loading="lazy" />
-          : <span className="monogram" aria-hidden="true">{initials(item.name)}</span>}
+          : <span className="monogram" aria-hidden="true">{item.mono || initials(item.name)}</span>}
       </div>
       <h3>{item.name}</h3>
       {meta && <p className="meta">{meta}</p>}

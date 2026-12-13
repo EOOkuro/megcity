@@ -22,5 +22,9 @@ export const MENU = [
   {
     "label": "FedOS",
     "to": "/fedos"
+  },
+  {
+    "label": "Sponsors",
+    "to": "/sponsors"
   }
 ];

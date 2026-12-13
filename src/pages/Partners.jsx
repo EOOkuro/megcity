@@ -1,8 +1,9 @@
 import { useEffect } from "react";
-import { PARTNERS, PARTNERS_INTRO, FUNDING, PHOTOS } from "../data/content.js";
-import { SITE } from "../data/site.js";
+import { Link } from "react-router-dom";
+import { PARTNERS, PARTNERS_INTRO, PARTNER_PATHS, PARTNER_QUESTIONS, PHOTOS } from "../data/content.js";
 import Photo from "../components/Photo.jsx";
 import LogoCard from "../components/LogoCard.jsx";
+import Inquiry from "../components/Inquiry.jsx";
 
 export default function Partners() {
   useEffect(() => { document.title = "Partners – MegCity Foundation"; }, []);
@@ -11,9 +12,14 @@ export default function Partners() {
       <h1 className="page-title">PARTNERS</h1>
       <p className="lede"><strong>{PARTNERS_INTRO}</strong></p>
 
-      <h2>HOW PROGRAMS ARE FUNDED</h2>
       <ul className="cards plain">
-        {FUNDING.map((f) => <li className="card" key={f.name}><h3>{f.name}</h3><p>{f.text}</p></li>)}
+        {PARTNER_PATHS.map((p) => (
+          <li className="card" key={p.name}>
+            <h3>{p.name}</h3>
+            <p>{p.text}</p>
+            {p.to && <Link className="go" to={p.to}>{p.link} →</Link>}
+          </li>
+        ))}
       </ul>
 
       <h2>OUR PARTNERS</h2>
@@ -32,7 +38,8 @@ export default function Partners() {
         <Photo photo={PHOTOS.coaches} />
       </div>
 
-      <p><a className="btn" href={"mailto:" + SITE.email + "?subject=Partnering%20with%20MegCity"}>Partner with us</a></p>
+      <Inquiry heading="START WITH A QUESTION" intro="Send us a question or an idea and we'll work out together what fits." subject="Partnering with MegCity" questions={PARTNER_QUESTIONS} light />
+      <p className="fine-note">Commercial brand? See <Link to="/sponsors">Sponsors</Link>.</p>
     </div>
   );
 }

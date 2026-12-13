@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import { FEDOS, PHOTOS } from "../data/content.js";
 import Photo from "../components/Photo.jsx";
 
@@ -48,36 +49,22 @@ export default function FedOs() {
       </section>
 
       <section className="band alt">
-        <h2>From sign-up to first whistle</h2>
-        <ol className="feature-grid four plain">
-          {FEDOS.steps.map((s, i) => (
-            <li key={s.name}><span className="step-num">{i + 1}</span><h3>{s.name}</h3><p>{s.text}</p></li>
+        <h2>Questions</h2>
+        <dl className="qa">
+          {FEDOS.faq.map((f) => (
+            <div key={f.q}><dt>{f.q}</dt><dd>{f.a}</dd></div>
           ))}
-        </ol>
-      </section>
-
-      <section className="band">
-        <div className="fedos-two">
-          <div>
-            <h2>Pricing</h2>
-            <p className="lede">{FEDOS.pricing}</p>
-            <p><a className="btn" href={FEDOS.demo}>Talk to us about pricing</a></p>
-          </div>
-          <div>
-            <h2>Questions</h2>
-            {FEDOS.faq.map((f) => (
-              <details className="faq" key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="band cta-band">
-        <h2>Ready for the next season?</h2>
+        </dl>
         <div className="hero-actions">
           <a className="hero-button" href={FEDOS.signup} target="_blank" rel="noreferrer">Create your free account</a>
           <a className="text-link" href={FEDOS.demo}>Book a demo</a>
         </div>
+      </section>
+
+      <section className="band cta-band">
+        <h2>Playing, not running?</h2>
+        <p className="lede">Looking for a league to join or a schedule to check? Start with our leagues.</p>
+        <p><Link className="btn" to="/leagues">See our leagues</Link></p>
       </section>
     </div>
   );
