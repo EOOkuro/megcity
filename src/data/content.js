@@ -26,32 +26,102 @@ export const LEAGUES = [
   {
     name: "Chicago Futsal League",
     url: "https://chicagofutsaleague.vercel.app",
-    blurb: "A network of futsal leagues with host venues across Chicago, joined by promotion and relegation.",
+    facts: "Futsal · Host venues across Chicago",
+    blurb: "A network of futsal leagues joined by promotion and relegation.",
+    action: "Find a futsal league",
   },
   {
     name: "Chicago Super League",
     url: "https://chicagosuperleague.com",
-    blurb: "South Side soccer leagues for every age, from 4 to adult.",
+    facts: "Ages 4 to adult · South Side",
+    blurb: "South Side soccer leagues for every age.",
+    action: "Register or see schedules",
   },
   {
-    name: "SMESL",
+    name: "SMESL at Tuley Park",
     url: "https://smesl.vercel.app",
-    blurb: "The Southside Middle & Elementary School Soccer League: school teams from Pre-K through 8th grade at Tuley Park.",
+    facts: "Pre-K to 8th grade · Tuley Park",
+    blurb: "The Southside Middle & Elementary School Soccer League, with school teams playing at Tuley Park.",
+    action: "See the season schedule",
   },
 ];
 
-export const INCUBATION = {
-  statement: "We help soccer grow everywhere.",
-  places: ["Chicago, IL", "Kisumu, Kenya", "Migori, Kenya"],
-};
+// ── PARTNERS (impact track) ─────────────────────────────────
+// Add a partner by dropping its logo in /public/logos and adding a line here.
+// `url` is optional: without it the card is not a link. `area` is optional.
+export const PARTNERS_INTRO =
+  "We work with schools, community groups and local organizations to run ongoing or one-off specialized programs that create direct community impact.";
 
-// Add more clubs here as they join.
-export const CLUBS = ["Hyde Park Rangers FC", "Englewood Athletic Club"];
+export const FUNDING = [
+  { name: "Grant-funded", text: "Programs backed by grants from foundations, public sources and community funders." },
+  { name: "Self-funded", text: "Programs paid for by MegCity, the partner or program fees, with no outside grant needed." },
+  { name: "Infrastructure-building", text: "Funding aimed at what lasts: fields, equipment, coach training and the systems that run a league." },
+];
 
 export const PARTNERS = [
-  { name: "St. Thomas the Apostle School", note: "Hyde Park", url: "https://www.stthomashydepark.org/" },
-  { name: "Cambridge Classical Academy", note: "Bronzeville", url: "https://www.cambridgeclassicalacademy.com/" },
+  { name: "St. Thomas the Apostle School", type: "School", area: "Hyde Park", logo: "st-thomas", url: "https://www.stthomashydepark.org/" },
+  { name: "Cambridge Classical Academy", type: "School", area: "Bronzeville", logo: "cambridge-classical", url: "https://www.cambridgeclassicalacademy.com/" },
+  { name: "The Ancona School", type: "School", logo: "ancona" },
+  { name: "Chicago Collegiate", type: "School", logo: "chicago-collegiate" },
+  { name: "St. Ethelreda School", type: "School", logo: "st-ethelreda" },
+  { name: "Academy of St. Benedict the African", type: "School", logo: "st-benedict" },
+  { name: "St. Ailbe School", type: "School", logo: "st-ailbe" },
+  { name: "Hyde Park Neighborhood Club", type: "Community organization", area: "Hyde Park", logo: "hpnc" },
 ];
+
+// ── INCUBATION (path to independence) ───────────────────────
+export const INCUBATION = {
+  statement: "We help soccer grow everywhere.",
+  intro:
+    "We take on clubs, programs, leagues and projects and build them up to become independent organizations that serve their own community, city or country.",
+  steps: [
+    { name: "Launch", text: "MegCity starts it with support: setup, coaches, fields, registration and a place in a league." },
+    { name: "Build", text: "Local people take on coaching, scheduling and money, with MegCity alongside them." },
+    { name: "Share the lead", text: "A local board and volunteers make the decisions. MegCity moves from running it to advising." },
+    { name: "Stand alone", text: "The organization owns its name, books, people and future, and serves its own community." },
+  ],
+  places: [
+    { name: "Chicago, IL", role: "Where the model is built", text: "Clubs, a pyramid of leagues and school programs, tested in neighborhoods across the city." },
+    { name: "Winam Gulf Region, Kenya", role: "Same model, locally owned", text: "Soccer incubation run by and for the communities of the Winam Gulf region." },
+  ],
+  connect:
+    "Chicago and the Winam Gulf Region share one set of incubation principles, and each is owned locally. They learn from each other's clubs, coaches and leagues, and players can find pathways across borders.",
+};
+
+// Clubs in incubation. `area` and `logo` are optional (no logo shows initials).
+export const CLUBS = [
+  { name: "Hyde Park Rangers FC", area: "Hyde Park", logo: "hyde-park-rangers" },
+  { name: "Englewood Athletic Club", area: "Englewood", logo: "englewood-ac" },
+  { name: "Bronzeville Athletic Club", area: "Bronzeville", logo: "bronzeville-ac" },
+  { name: "South Shore Sports Club", area: "South Shore", logo: "south-shore-sc" },
+  { name: "Midway FC", area: "Chicago", logo: "midway-fc" },
+  { name: "Club de Fútbol de Pilsen", area: "Pilsen", logo: "pilsen" },
+  { name: "Pico FC", area: "Senegambian community", logo: "pico-fc" },
+  { name: "Al Farooq", area: "Faith community", logo: "al-farooq" },
+  { name: "Hunnids AC", logo: "hunnids-ac" },
+  { name: "Beverly FC", area: "Beverly", logo: "beverly-fc" },
+  { name: "CF Colonia", area: "Back of the Yards · Latina women", logo: "cf-colonia" },
+  { name: "Nynam FC", area: "Homa Bay · Winam Gulf Region" },
+  { name: "Omoche FC", area: "Rangwe · Winam Gulf Region" },
+  { name: "Nyambare FC", area: "Rangwe · Winam Gulf Region" },
+  { name: "Chicago Wit", area: "Greater Grand Crossing · Black women" },
+];
+
+// Our goals (About page).
+export const GOALS = [
+  { name: "Soccer as a change agent", text: "We use the game to open doors: access, belonging, leadership and long-term opportunity." },
+  { name: "Growing soccer everywhere", text: "From Chicago to the Winam Gulf Region, we help soccer take root and grow in the places that want it." },
+  { name: "Growing soccer in Black America", text: "Our roots. We are a South Side Chicago organization, and we build the game from here." },
+  { name: "Soccer for communities not well represented", text: "We bring the game to communities that are left out of it, and help them run it for themselves." },
+];
+
+// Photos. Files live in /public/photos.
+export const PHOTOS = {
+  courtyard: { src: "school-courtyard", alt: "Students playing a small-sided game in a school courtyard", caption: "St. Ailbe students at play" },
+  park: { src: "school-park", alt: "Young players from St. Ailbe and HPNC posing on a park field", caption: "St. Ailbe and HPNC players" },
+  coaches: { src: "coaches-kids", alt: "Coaches and young players smiling on a Chicago field", caption: "Coaches and players" },
+  team: { src: "team", pos: "50% 25%", alt: "A club team in blue striped kits lined up on a turf field", caption: "Club soccer in Chicago" },
+};
 
 // Set the address of the FedOs app when it is live. Leave empty to hide the button.
 export const FEDOS = { url: "" };

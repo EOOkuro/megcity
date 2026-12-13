@@ -16,6 +16,7 @@ Import this repo in Vercel (framework: Vite). No settings needed. Optional envir
 - `VITE_SITE_BRAND` — overrides the site name.
 
 ## Where things live
-- `src/data/content.js` — all the text: mission, leagues, incubation places, clubs, partners, FedOs link.
+- `src/data/content.js` — all the text: mission, leagues, partners and funding tracks, incubation steps, places and clubs, FedOs link.
+- `src/data/images.js` — all logos and photos, embedded so they travel with the code. `content.js` refers to them by name.
 - `src/data/menu.js` — navigation.
 - `src/data/pages.json` — the older MegCity league pages exported from WordPress.

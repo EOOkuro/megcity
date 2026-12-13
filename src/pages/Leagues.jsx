@@ -1,24 +1,34 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { LEAGUES, LEGACY } from "../data/content.js";
+import Photo from "../components/Photo.jsx";
+import { LEAGUES, LEGACY, PHOTOS } from "../data/content.js";
 
 export default function Leagues() {
   useEffect(() => { document.title = "Leagues – MegCity Foundation"; }, []);
   return (
     <div className="container prose">
-      
       <h1 className="page-title">OUR LEAGUES</h1>
       <p>Each league has its own site for schedules, teams and registration.</p>
-      <div className="cards">
+      <ul className="cards plain">
         {LEAGUES.map((l) => (
-          <a className="card" key={l.name} href={l.url} target="_blank" rel="noreferrer">
-            <h3>{l.name.toUpperCase()}</h3><p>{l.blurb}</p><span className="go">Visit site ↗</span>
-          </a>
+          <li key={l.name}>
+            <a className="card league-card" href={l.url} target="_blank" rel="noreferrer">
+              <h3>{l.name}</h3>
+              <p className="meta">{l.facts}</p>
+              <p>{l.blurb}</p>
+              <span className="go">{l.action} ↗</span>
+            </a>
+          </li>
         ))}
+      </ul>
+      <div className="photo-grid">
+        <Photo photo={PHOTOS.park} />
+        <Photo photo={PHOTOS.team} />
+        <Photo photo={PHOTOS.coaches} />
       </div>
       <h2>MORE MEGCITY LEAGUE PAGES</h2>
       <p>Earlier league pages and registrations from the MegCity site.</p>
-      <p>{LEGACY.map((l) => <Link className="tag" key={l.to} to={l.to}>{l.label}</Link>)}</p>
+      <ul className="chips plain">{LEGACY.map((l) => <li key={l.to}><Link className="tag" to={l.to}>{l.label}</Link></li>)}</ul>
     </div>
   );
 }
