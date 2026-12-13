@@ -8,6 +8,10 @@ export const MENU = [
     "to": "/about"
   },
   {
+    "label": "Team",
+    "to": "/team"
+  },
+  {
     "label": "Leagues",
     "to": "/leagues"
   },

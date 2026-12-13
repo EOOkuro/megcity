@@ -7,6 +7,7 @@ import Incubation from "./pages/Incubation.jsx";
 import Partners from "./pages/Partners.jsx";
 import FedOs from "./pages/FedOs.jsx";
 import Sponsors from "./pages/Sponsors.jsx";
+import Team from "./pages/Team.jsx";
 import Page from "./pages/Page.jsx";
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/partners" element={<Partners />} />
         <Route path="/fedos" element={<FedOs />} />
         <Route path="/sponsors" element={<Sponsors />} />
+        <Route path="/team" element={<Team />} />
         <Route path="/*" element={<Page />} />
       </Route>
     </Routes>

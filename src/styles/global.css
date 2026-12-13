@@ -140,3 +140,10 @@ ul.chips { display:flex; flex-wrap:wrap; gap:10px; } ul.chips .chip,ul.chips .ta
 .band.alt .qa+.hero-actions .hero-button { background:#fff; color:var(--indigo); }
 .band.alt .qa+.hero-actions .hero-button:hover { background:var(--purple); color:#fff; }
 .band.alt .qa+.hero-actions .text-link { color:#fff; border-color:#fff; }
+
+/* Team page */
+.cards.people { grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); }
+.person-card { text-align:center; display:flex; flex-direction:column; align-items:center; }
+.person-photo { width:120px; height:120px; border-radius:50%; object-fit:cover; margin:0 0 14px; display:block; }
+.person-mono { display:flex; align-items:center; justify-content:center; background:var(--primary); color:var(--on-primary); font-size:38px; font-weight:800; }
+.person-card h3 { font-size:22px; margin:0 0 4px; }

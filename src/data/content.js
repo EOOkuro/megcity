@@ -226,3 +226,17 @@ export const SPONSORS = {
     "We have a campaign idea. Can we build it with you?",
   ],
 };
+
+// ── TEAM (Team page) ────────────────────────────────────────
+// `photo` is a key in people-images.js; leave it out to show initials until there is a picture.
+// `url` is optional: without it no link shows. `link` is the link label.
+export const LEADERSHIP = [
+  { name: "Ezra Okuro", role: "Program Director", org: "MegCity Foundation", photo: "ezra", url: "", link: "LinkedIn" },
+  { name: "Laura", role: "Operations Consultant", org: "BKG", photo: "laura", url: "", link: "LinkedIn" },
+];
+
+export const COACHES = [
+  { name: "Barbara Diamond", role: "Coach", org: "St. Thomas · Hyde Park Rangers FC", photo: "barbara" },
+  { name: "Em Rooney", role: "Coach", org: "Hyde Park Rangers FC" },
+  { name: "Carlos Velasco", role: "Coach", org: "Hyde Park Neighborhood Club" },
+];
