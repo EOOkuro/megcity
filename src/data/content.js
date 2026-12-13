@@ -232,7 +232,7 @@ export const SPONSORS = {
 // `url` is optional: without it no link shows. `link` is the link label.
 export const LEADERSHIP = [
   { name: "Ezra Okuro", role: "Program Director", org: "MegCity Foundation", photo: "ezra", url: "", link: "LinkedIn" },
-  { name: "Laura", role: "Operations Consultant", org: "MegCity Foundation", photo: "laura", url: "", link: "LinkedIn" },
+  { name: "Laura Arias", role: "Operations Consultant", org: "MegCity Foundation", photo: "laura", url: "", link: "LinkedIn" },
 ];
 
 export const COACHES = [
