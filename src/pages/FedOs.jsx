@@ -17,6 +17,14 @@ export default function FedOs() {
         <p className="fine">Already running a league on FedOS? <a href={FEDOS.login} target="_blank" rel="noreferrer">Sign in</a></p>
       </section>
 
+      <section className="band why">
+        <h2>{FEDOS.why.heading}</h2>
+        <p className="lede">{FEDOS.why.lede}</p>
+        <ul className="cards plain">
+          {FEDOS.why.points.map((w) => <li className="card" key={w.name}><h3>{w.name}</h3><p>{w.text}</p></li>)}
+        </ul>
+      </section>
+
       <section className="band tight-top">
         <h2>Running on FedOS in Chicago</h2>
         <ul className="chips plain">{FEDOS.running.map((n) => <li className="chip" key={n}>{n}</li>)}</ul>

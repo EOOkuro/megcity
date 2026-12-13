@@ -25,6 +25,7 @@ export const STORY = [
 export const LEAGUES = [
   {
     name: "Chicago Futsal League",
+    logo: "/league-logos/futsal.png",
     url: "https://chicagofutsaleague.vercel.app",
     facts: "Futsal · Host venues across Chicago",
     blurb: "A network of futsal leagues joined by promotion and relegation.",
@@ -32,6 +33,7 @@ export const LEAGUES = [
   },
   {
     name: "Chicago Super League",
+    logo: "/league-logos/csl.png",
     url: "https://chicagosuperleague.com",
     facts: "Ages 4 to adult · South Side",
     blurb: "South Side soccer leagues for every age.",
@@ -39,6 +41,7 @@ export const LEAGUES = [
   },
   {
     name: "SMESL at Tuley Park",
+    logo: "/league-logos/smesl.png",
     url: "https://smesl.vercel.app",
     facts: "Pre-K to 8th grade · Tuley Park",
     blurb: "The Southside Middle & Elementary School Soccer League, with school teams playing at Tuley Park.",
@@ -130,7 +133,17 @@ export const FEDOS = {
   login: "https://www.thefedos.com/login",
   demo: "mailto:eookuro@tekkerz.co?subject=FedOS%20demo",
   headline: "Run your whole season from one place.",
-  intro: "FedOS is the operating system for leagues, clubs and schools: registration, rosters, schedules, results and fees, built for the people who actually run youth and community sports.",
+  intro: "FedOS automates the work a federation does: registration, rosters, schedules, results, fees and transfers. We built it so that running organized soccer stops depending on who can afford to.",
+  why: {
+    heading: "Why we built FedOS",
+    lede: "Organized soccer runs on federations, and federations run on paperwork, money and staff. Where those are scarce, the game closes up and pay to play fills the gap. FedOS exists to change that.",
+    points: [
+      { name: "Crush pay to play", text: "When every league has to rebuild its own admin from scratch, the cost lands on families. We automate what a federation does so the cost of running a league drops, and the game stays accessible to every kid who wants to play." },
+      { name: "One system, real independence", text: "A unified system means players, clubs, leagues and federations share one record. Each league and club still runs itself, with its own link, its own rules and its own fees." },
+      { name: "Level up the smaller federations", text: "Many federations, including local and country-level bodies like those in Kenya, do not have the staff or software the big ones have. FedOS gives them the same tools from day one, so resources stop deciding who can organize." },
+      { name: "Transfers and the rest of the federation job", text: "Registration, rosters, schedules, results and fees are the start. FedOS also handles player transfers between clubs and is built to take on more of what a federation does, so the work no longer sits in spreadsheets and inboxes." },
+    ],
+  },
   running: ["Chicago Futsal League", "SMESL", "Hyde Park Rangers"],
   features: [
     { name: "Registration that lands in the right place", text: "Every league and club gets its own sign-up form and its own link. Put it on your website, or share the link. Each sign-up goes straight into that league's or club's list." },
@@ -141,6 +154,7 @@ export const FEDOS = {
     { name: "Messages", text: "Players and parents can write to a team directly. Only the family and the club's admins can see the conversation." },
   ],
   audiences: [
+    { name: "Federations", text: "Automate the core of what you do, from registration and transfers to competitions and fees, without needing a large team or a large budget." },
     { name: "Leagues", text: "Run divisions, teams, schedules, results and fees for every club that plays with you." },
     { name: "Clubs, schools and groups", text: "Keep your players, teams and calendar in one place, and join the leagues you play in." },
     { name: "Players and parents", text: "Register once, find a team, see the schedule, pay the fee, and update your details when something changes." },
@@ -153,7 +167,7 @@ export const FEDOS = {
   ],
   pricing: "Starting a league, club or group is free. For larger organizations and multi-league setups, tell us what you run and we'll put together a plan.",
   faq: [
-    { q: "Who is FedOS for?", a: "Leagues, clubs, schools and community groups that run youth and community sports, plus the players and parents who sign up with them." },
+    { q: "Who is FedOS for?", a: "Federations, leagues, clubs, schools and community groups that run youth and community sports, plus the players and parents who sign up with them." },
     { q: "Can one person run more than one league or club?", a: "Yes. One login can run as many leagues, clubs or groups as you need." },
     { q: "Do I have to change my website?", a: "No. Every league and club gets its own registration link. Put it on your current website, or just share the link." },
     { q: "What can a family change after registering?", a: "Families can update their details when something changes, so you do not have to chase corrections." },

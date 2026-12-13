@@ -13,6 +13,7 @@ export default function Leagues() {
         {LEAGUES.map((l) => (
           <li key={l.name}>
             <a className="card league-card" href={l.url} target="_blank" rel="noreferrer">
+              {l.logo && <img className="league-logo" src={l.logo} alt="" onError={(e) => { e.currentTarget.style.display = "none"; }} />}
               <h3>{l.name}</h3>
               <p className="meta">{l.facts}</p>
               <p>{l.blurb}</p>
